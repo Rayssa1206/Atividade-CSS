@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Encontro de Tecnologia do Campus — Prática de seletores</title>
+  <link rel="stylesheet" href="seletores.css">
+</head>
+
+<body>
+  <!-- O HTML já está pronto. Durante a prática, escreva no arquivo seletores.css. -->
+  <header>
+    <p>Tecnologias Web · Aula 08</p>
+    <h1>Encontro de Tecnologia do Campus</h1>
+    <p class="apresentacao">Participe de um dia de conversas, oficinas e troca de experiências sobre a Web.</p>
+
+    <nav aria-label="Navegação do evento">
+      <a href="#sobre">Sobre o encontro</a> |
+      <a href="#programacao">Programação</a> |
+      <a href="#participacao">Participação</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="sobre">
+      <h2>Sobre o encontro</h2>
+      <p>Estudantes e professores vão compartilhar projetos e conhecer novas ideias.</p>
+      <!-- A classe destaque também aparece em um artigo da programação. -->
+      <p id="aviso" class="destaque recado">A participação é gratuita. As oficinas têm vagas limitadas.</p>
+    </section>
+
+    <section id="programacao">
+      <h2>Programação</h2>
+      <p>Confira as três atividades do encontro.</p>
+
+      <article class="atividade destaque">
+        <h3>Abertura: a Web que construímos</h3>
+        <p class="horario">08h — Auditório</p>
+        <p>Uma conversa sobre páginas acessíveis e a importância dos padrões Web.</p>
+        <div class="detalhes">
+          <p>Convidada: professora Ana. Atividade aberta a todas as turmas.</p>
+        </div>
+      </article>
+
+      <article class="atividade">
+        <h3>Oficina: primeiros estilos com CSS</h3>
+        <p class="horario">10h — Laboratório 1</p>
+        <p>Uma prática para experimentar seletores e modificar a aparência de uma página.</p>
+        <div class="detalhes">
+          <p>Mediação: equipe de monitoria. Traga seu computador, se possível.</p>
+        </div>
+      </article>
+
+      <article class="atividade">
+        <h3>Mostra de projetos dos estudantes</h3>
+        <p class="horario">14h — Biblioteca</p>
+        <p>Conheça os sites produzidos nas aulas de Tecnologias Web.</p>
+        <div class="detalhes">
+          <p>Apresentação: estudantes da disciplina. Haverá espaço para perguntas.</p>
+        </div>
+      </article>
+    </section>
+
+    <section id="participacao">
+      <h2>Prepare sua participação</h2>
+      <p>Para acompanhar as atividades, organize os seguintes materiais:</p>
+      <ul class="materiais">
+        <li>Caderno para anotações.</li>
+        <li>Computador com editor de código e navegador.</li>
+        <li>Uma ideia de página para compartilhar.</li>
+      </ul>
+
+      <h3>Experimente os campos</h3>
+      <p>Este formulário serve para praticar os seletores. Não há envio de inscrição.</p>
+      <form>
+        <fieldset>
+          <legend>Dados para a atividade</legend>
+          <p>
+            <label for="nome">Nome (obrigatório)</label>
+            <input type="text" id="nome" name="nome" required>
+          </p>
+          <p>
+            <label for="email">E-mail (obrigatório)</label>
+            <input type="email" id="email" name="email" required>
+          </p>
+          <p>
+            <label>
+              <input type="checkbox" name="interesse" value="oficina">
+              <span>Tenho interesse na oficina de CSS.</span>
+            </label>
+          </p>
+          <button type="reset">Limpar campos</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Evento fictício para a prática de Tecnologias Web.</p>
+    <a href="#sobre">Voltar à apresentação do encontro</a>
+  </footer>
+</body>
+</html>

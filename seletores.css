@@ -1,0 +1,126 @@
+* {
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 24px;
+  background-color: #f8fafc;
+  line-height: 1.5;
+}
+
+p {
+  color: #334155;
+}
+h1, h2, h3 {
+  color: #164e63;
+}
+.atividade {
+  padding: 12px;
+  margin-bottom: 16px;
+  border: 1px solid #94a3b8;
+}
+
+.destaque {
+  background-color: #fef3c7;
+}
+#aviso {
+  font-weight: bold;
+  border-left: 4px solid #925100;
+  padding: 8px;
+}
+.atividade.destaque {
+  border: 3px solid #925100;
+}
+input[type="email"] {
+  background-color: #eff6ff;
+  border: 2px solid #2563eb;
+  padding: 6px;
+}
+
+input[required] {
+  border-left: 4px solid #925100;
+}
+.atividade p {
+  background-color: #e0f2fe;
+  padding: 6px;
+}
+
+.atividade > p {
+  border-left: 3px solid #0369a1;
+}
+.atividade h3 + p {
+  font-weight: bold;
+}
+
+.atividade h3 ~ p {
+  text-decoration: underline;
+}
+.materiais li:first-child {
+  font-weight: bold;
+}
+
+.materiais li:nth-child(even) {
+  background-color: #dcfce7;
+}
+a {
+  color: #1d4ed8;
+}
+
+a:hover {
+  color: #9a3412;
+  text-decoration: none;
+}
+
+
+
+
+a:focus-visible, input:focus-visible, button:focus-visible {
+  outline: 3px solid #7c3aed;
+  outline-offset: 3px;
+}
+
+
+
+
+
+
+input:checked + span {
+  color: #166534;
+  font-weight: bold;
+}
+
+.apresentacao::first-letter {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.recado {
+  color: #925100;
+}
+
+.recado {
+  color: #166534;
+}
+
+#aviso {
+  color: #1d4ed8;
+}
+
+.detalhes p{
+  font-style: italic;
+}
+
+.materiais li:last-child{
+  text-decoration: underline;
+  
+}
+
+.atividade:not(.destaque){
+  border-style: dashed;
+
+}
+
+input[type="text"],
+input[type="email"] {
+  font-size: 16px;
+}
